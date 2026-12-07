@@ -1,13 +1,7 @@
-"""Modul data KosMate (Tahap 1 - Hasan).
+"""Pemuatan, validasi, dan pemformatan data listing KosMate.
 
-Kontrak fungsi untuk anggota lain:
-    load_kos()            -> list[dict]  seluruh listing
-    get_kos_by_id(id)     -> dict | None satu listing
-    format_rupiah(nilai)  -> str         "Rp 1.100.000" atau "Belum tersedia"
-    format_ya_tidak(nilai)-> str         "Ya" / "Tidak" / "Belum tersedia"
-
-Aturan penting: nilai yang tidak diketahui disimpan sebagai None (bukan 0).
-UI wajib menangani None dan menampilkan "Belum tersedia".
+Nilai yang tidak diketahui disimpan sebagai None (bukan 0 atau False).
+Antarmuka harus menampilkan status belum dikonfirmasi untuk data yang kosong.
 """
 import json
 from pathlib import Path
@@ -15,12 +9,10 @@ from typing import Any, Optional
 
 DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "kos.json"
 BELUM_TERSEDIA = "Belum tersedia"
-REQUIRED_FIELDS = ("id", "nama_kos", "area", "harga_bulanan")
+REQUIRED_FIELDS = ("id", "nama_kos", "area", "harga_bulanan", "sumber_url")
 
 STATUS_LABEL = {
-    "demo_terbaru": "Data demo - terbaru",
-    "demo_perlu_konfirmasi": "Data demo - perlu konfirmasi (data lama)",
-    "demo_belum_lengkap": "Data demo - belum lengkap",
+    "sumber_publik_perlu_konfirmasi": "Sumber publik • perlu konfirmasi",
 }
 
 
@@ -32,11 +24,15 @@ def load_kos(path: Path = DATA_PATH) -> list[dict]:
         raise ValueError("kos.json harus berisi list listing.")
     seen = set()
     for item in data:
+        if not isinstance(item, dict):
+            raise ValueError("Setiap listing harus berupa object/dictionary.")
         missing = [k for k in REQUIRED_FIELDS if k not in item]
         if missing:
             raise ValueError(f"Listing {item.get('id', '?')} kekurangan field: {missing}")
         if item["id"] in seen:
             raise ValueError(f"ID listing duplikat: {item['id']}")
+        if item.get("harga_bulanan") is not None and int(item["harga_bulanan"]) < 0:
+            raise ValueError(f"Harga listing {item['id']} tidak boleh negatif.")
         seen.add(item["id"])
     return data
 
@@ -56,9 +52,16 @@ def format_rupiah(nilai: Any) -> str:
 
 def format_ya_tidak(nilai: Optional[bool]) -> str:
     if nilai is None:
-        return BELUM_TERSEDIA
+        return "Belum dikonfirmasi"
     return "Ya" if nilai else "Tidak"
 
 
 def label_status(status: Optional[str]) -> str:
     return STATUS_LABEL.get(status or "", BELUM_TERSEDIA)
+
+
+def format_deposit(kos: dict[str, Any]) -> str:
+    """Format deposit numeric or explanatory note without inventing a value."""
+    if kos.get("deposit") is not None:
+        return format_rupiah(kos.get("deposit"))
+    return kos.get("deposit_keterangan") or "Belum dikonfirmasi"

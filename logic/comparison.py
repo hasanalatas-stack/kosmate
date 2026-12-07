@@ -4,7 +4,8 @@
 COMPARISON_FIELDS = [
     ("Nama kos", "nama_kos"),
     ("Area", "area"),
-    ("Harga sewa", "harga_bulanan"),
+    ("Harga mulai dari", "harga_bulanan"),
+    ("Jenis harga", "jenis_harga"),
     ("Deposit", "deposit"),
     ("Tipe kamar", "tipe_kamar"),
     ("Kamar mandi dalam", "kamar_mandi_dalam"),
@@ -21,6 +22,7 @@ COMPARISON_FIELDS = [
     ("Aturan hewan", "aturan.aturan_hewan"),
     ("Terakhir diperbarui", "last_updated"),
     ("Status data", "status_data"),
+    ("Sumber data", "sumber_data"),
 ]
 
 

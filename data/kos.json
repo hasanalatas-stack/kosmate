@@ -1,302 +1,116 @@
 [
   {
     "id": "KOS-001",
-    "nama_kos": "Kos Melati Demo",
-    "area": "Babakan Raya",
-    "alamat_ringkas": "Gang Melati, Babakan Raya (data demo)",
-    "deskripsi": "Kos putri dekat jalur angkot, lingkungan tenang.",
-    "harga_bulanan": 1100000,
-    "deposit": 500000,
-    "biaya_listrik": {
-      "termasuk_dalam_sewa": true,
-      "estimasi_bulanan": null
-    },
-    "biaya_lain": [],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Single",
-    "ukuran_opsional": 12,
-    "kamar_mandi_dalam": false,
-    "furnished": false,
-    "fasilitas": {
-      "wifi": true,
-      "ac": false,
-      "laundry": true,
-      "parkir": true,
-      "dapur": false,
-      "keamanan": true
-    },
-    "aturan": {
-      "jam_malam": "22.00",
-      "akses_tamu": "Terbatas di ruang tamu",
-      "khusus_gender": "Putri",
-      "aturan_hewan": "Tidak boleh"
-    },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 0.8,
-    "catatan_akses": "Jalan kaki 10 menit ke gerbang kampus",
-    "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 1",
-      "telepon": "0800-0000-1001",
-      "catatan": "Kontak placeholder untuk demo"
-    },
-    "last_updated": "2026-11-20",
-    "status_data": "demo_terbaru"
-  },
-  {
-    "id": "KOS-002",
-    "nama_kos": "Kos Anggrek Demo",
-    "area": "Babakan Raya",
-    "alamat_ringkas": "Jl. Anggrek, Babakan Raya (data demo)",
-    "deskripsi": "Kamar luas dengan kamar mandi dalam dan AC.",
-    "harga_bulanan": 1850000,
-    "deposit": 1000000,
-    "biaya_listrik": {
-      "termasuk_dalam_sewa": false,
-      "estimasi_bulanan": 150000
-    },
-    "biaya_lain": [
-      {
-        "nama": "Kebersihan",
-        "jumlah": 50000,
-        "jenis": "bulanan"
-      }
-    ],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Single",
-    "ukuran_opsional": 16,
-    "kamar_mandi_dalam": true,
-    "furnished": true,
-    "fasilitas": {
-      "wifi": true,
-      "ac": true,
-      "laundry": true,
-      "parkir": true,
-      "dapur": false,
-      "keamanan": true
-    },
-    "aturan": {
-      "jam_malam": "23.00",
-      "akses_tamu": "Boleh sampai 21.00",
-      "khusus_gender": "Putra/Putri",
-      "aturan_hewan": "Tidak boleh"
-    },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 0.6,
-    "catatan_akses": "Dekat halte dan warung makan",
-    "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 2",
-      "telepon": "0800-0000-1002",
-      "catatan": "Kontak placeholder untuk demo"
-    },
-    "last_updated": "2026-11-25",
-    "status_data": "demo_terbaru"
-  },
-  {
-    "id": "KOS-003",
-    "nama_kos": "Kos Mawar Demo",
-    "area": "Dramaga",
-    "alamat_ringkas": "Jl. Raya Dramaga (data demo)",
-    "deskripsi": "Kos campur sederhana, harga ramah kantong.",
-    "harga_bulanan": 750000,
-    "deposit": 300000,
-    "biaya_listrik": {
-      "termasuk_dalam_sewa": false,
-      "estimasi_bulanan": 80000
-    },
-    "biaya_lain": [],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Sharing",
-    "ukuran_opsional": 9,
-    "kamar_mandi_dalam": false,
-    "furnished": false,
-    "fasilitas": {
-      "wifi": false,
-      "ac": false,
-      "laundry": false,
-      "parkir": true,
-      "dapur": true,
-      "keamanan": false
-    },
-    "aturan": {
-      "jam_malam": "Bebas",
-      "akses_tamu": "Boleh",
-      "khusus_gender": null,
-      "aturan_hewan": "Tidak boleh"
-    },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 1.5,
-    "catatan_akses": "Naik angkot 10 menit",
-    "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 3",
-      "telepon": "0800-0000-1003",
-      "catatan": "Kontak placeholder untuk demo"
-    },
-    "last_updated": "2026-09-02",
-    "status_data": "demo_perlu_konfirmasi"
-  },
-  {
-    "id": "KOS-004",
-    "nama_kos": "Kos Kenanga Demo",
-    "area": "Dramaga",
-    "alamat_ringkas": "Gang Kenanga, Dramaga (data demo)",
-    "deskripsi": "Kos putra dengan dapur bersama dan parkir motor.",
-    "harga_bulanan": 950000,
+    "nama_kos": "Rukita Sakura Depok",
+    "area": "Kukusan",
+    "alamat_ringkas": "Jl. Masjid Al Faruq No. 31, Kukusan, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 2070000,
+    "jenis_harga": "mulai_dari",
     "deposit": null,
-    "biaya_listrik": {
-      "termasuk_dalam_sewa": false,
-      "estimasi_bulanan": 100000
-    },
-    "biaya_lain": [],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Single",
-    "ukuran_opsional": 10,
-    "kamar_mandi_dalam": false,
-    "furnished": false,
-    "fasilitas": {
-      "wifi": true,
-      "ac": false,
-      "laundry": false,
-      "parkir": true,
-      "dapur": true,
-      "keamanan": false
-    },
-    "aturan": {
-      "jam_malam": "00.00",
-      "akses_tamu": "Boleh",
-      "khusus_gender": "Putra",
-      "aturan_hewan": "Tidak boleh"
-    },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 1.2,
-    "catatan_akses": "Ojek/angkot 5 menit",
-    "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 4",
-      "telepon": "0800-0000-1004",
-      "catatan": "Kontak placeholder untuk demo"
-    },
-    "last_updated": "2026-10-10",
-    "status_data": "demo_belum_lengkap"
-  },
-  {
-    "id": "KOS-005",
-    "nama_kos": "Kos Cempaka Demo",
-    "area": "Babakan Tengah",
-    "alamat_ringkas": "Jl. Cempaka (data demo)",
-    "deskripsi": "Kos putri dengan keamanan CCTV dan laundry.",
-    "harga_bulanan": 1350000,
-    "deposit": 700000,
-    "biaya_listrik": {
-      "termasuk_dalam_sewa": true,
-      "estimasi_bulanan": null
-    },
-    "biaya_lain": [
-      {
-        "nama": "Kebersihan",
-        "jumlah": 30000,
-        "jenis": "bulanan"
-      }
-    ],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Single",
-    "ukuran_opsional": 12,
-    "kamar_mandi_dalam": true,
-    "furnished": false,
-    "fasilitas": {
-      "wifi": true,
-      "ac": false,
-      "laundry": true,
-      "parkir": false,
-      "dapur": false,
-      "keamanan": true
-    },
-    "aturan": {
-      "jam_malam": "22.00",
-      "akses_tamu": "Terbatas di ruang tamu",
-      "khusus_gender": "Putri",
-      "aturan_hewan": "Tidak boleh"
-    },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 1.0,
-    "catatan_akses": "Jalan kaki 15 menit",
-    "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 5",
-      "telepon": "0800-0000-1005",
-      "catatan": "Kontak placeholder untuk demo"
-    },
-    "last_updated": "2026-11-12",
-    "status_data": "demo_terbaru"
-  },
-  {
-    "id": "KOS-006",
-    "nama_kos": "Kos Dahlia Demo",
-    "area": "Babakan Tengah",
-    "alamat_ringkas": "Gang Dahlia (data demo)",
-    "deskripsi": "Kamar sharing dua orang, cocok untuk berhemat.",
-    "harga_bulanan": 600000,
-    "deposit": 250000,
-    "biaya_listrik": {
-      "termasuk_dalam_sewa": true,
-      "estimasi_bulanan": null
-    },
-    "biaya_lain": [],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Sharing",
-    "ukuran_opsional": 14,
-    "kamar_mandi_dalam": false,
-    "furnished": false,
-    "fasilitas": {
-      "wifi": true,
-      "ac": false,
-      "laundry": false,
-      "parkir": false,
-      "dapur": true,
-      "keamanan": false
-    },
-    "aturan": {
-      "jam_malam": "22.30",
-      "akses_tamu": "Terbatas",
-      "khusus_gender": "Putra",
-      "aturan_hewan": "Tidak boleh"
-    },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 1.3,
-    "catatan_akses": "Dekat warung dan fotokopi",
-    "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 6",
-      "telepon": "0800-0000-1006",
-      "catatan": "Kontak placeholder untuk demo"
-    },
-    "last_updated": "2026-08-15",
-    "status_data": "demo_perlu_konfirmasi"
-  },
-  {
-    "id": "KOS-007",
-    "nama_kos": "Kos Edelweis Demo",
-    "area": "Darmaga Permai",
-    "alamat_ringkas": "Perumahan Darmaga Permai (data demo)",
-    "deskripsi": "Kos eksklusif furnished dengan AC dan parkir mobil.",
-    "harga_bulanan": 2400000,
-    "deposit": 1500000,
     "biaya_listrik": {
       "termasuk_dalam_sewa": null,
       "estimasi_bulanan": null
     },
-    "biaya_lain": [
-      {
-        "nama": "Biaya tambah penghuni",
-        "jumlah": 300000,
-        "jenis": "bulanan"
-      }
+    "biaya_lain": [],
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
+    "ukuran_opsional": null,
+    "kamar_mandi_dalam": true,
+    "furnished": true,
+    "fasilitas": {
+      "wifi": true,
+      "ac": true,
+      "laundry": true,
+      "parkir": true,
+      "dapur": null,
+      "keamanan": true
+    },
+    "aturan": {
+      "jam_malam": "Maksimal pukul 22.00",
+      "akses_tamu": "Tamu lawan jenis tidak boleh masuk kamar",
+      "khusus_gender": "Putri",
+      "aturan_hewan": "Tidak boleh"
+    },
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 0.558,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
+    "foto": [
+      "https://images.rukita.co/buildings/building/a38d1e0d-768.jpg"
     ],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Single",
-    "ukuran_opsional": 20,
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/place/sakura-depok",
+    "harga_sumber_teks": "Rp 2.230.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Halaman resmi Rukita mencantumkan fasilitas bersama Wi-Fi, parkir motor, laundry, CCTV, dan ruang tamu; tipe kamar yang tercantum memiliki AC dan kamar mandi dalam. Harga awal pada halaman sumber saat pemeriksaan: Rp2.070.000/bulan. Deposit 50% dari sewa bulanan. Detail dapat berbeda antar tipe kamar.",
+    "deposit_keterangan": "50% dari biaya sewa bulanan"
+  },
+  {
+    "id": "KOS-002",
+    "nama_kos": "Dhameita Kost Beji Depok",
+    "area": "Kukusan",
+    "alamat_ringkas": "Jl. Juragan Sinda Raya No. 25F, Kukusan, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 1050000,
+    "jenis_harga": "mulai_dari",
+    "deposit": 500000,
+    "biaya_listrik": {
+      "termasuk_dalam_sewa": null,
+      "estimasi_bulanan": null
+    },
+    "biaya_lain": [],
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
+    "ukuran_opsional": null,
+    "kamar_mandi_dalam": null,
+    "furnished": true,
+    "fasilitas": {
+      "wifi": true,
+      "ac": null,
+      "laundry": null,
+      "parkir": true,
+      "dapur": true,
+      "keamanan": true
+    },
+    "aturan": {
+      "jam_malam": null,
+      "akses_tamu": null,
+      "khusus_gender": "Putri",
+      "aturan_hewan": "Tidak boleh"
+    },
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 0.936,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
+    "foto": [
+      "https://images.rukita.co/buildings/building/a8e8aedd-cfe.jpg?tr=w-1200"
+    ],
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/place/dhameita-kost-beji-depok",
+    "harga_sumber_teks": "Rp 1.050.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Halaman Rukita mencantumkan Wi-Fi, parkir motor, dapur, CCTV, kulkas, dan kompor. Fasilitas kamar berbeda antar tipe: ada tipe yang memiliki AC dan kamar mandi dalam, sementara tipe lain tidak. Harga awal Rp1.050.000/bulan pada halaman sumber; deposit Rp500.000. Pastikan tipe kamar yang dipilih."
+  },
+  {
+    "id": "KOS-003",
+    "nama_kos": "Rukita Akasia Depok",
+    "area": "Kukusan",
+    "alamat_ringkas": "Jl. H. Amat II No. 7, Kukusan, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 1930000,
+    "jenis_harga": "mulai_dari",
+    "deposit": 500000,
+    "biaya_listrik": {
+      "termasuk_dalam_sewa": false,
+      "estimasi_bulanan": null
+    },
+    "biaya_lain": [],
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
+    "ukuran_opsional": null,
     "kamar_mandi_dalam": true,
     "furnished": true,
     "fasilitas": {
@@ -308,159 +122,345 @@
       "keamanan": true
     },
     "aturan": {
-      "jam_malam": "Bebas",
-      "akses_tamu": "Boleh sampai 22.00",
-      "khusus_gender": "Putra/Putri",
-      "aturan_hewan": "Boleh kucing"
-    },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 2.4,
-    "catatan_akses": "Perlu motor/ojek, 10 menit",
-    "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 7",
-      "telepon": "0800-0000-1007",
-      "catatan": "Kontak placeholder untuk demo"
-    },
-    "last_updated": "2026-11-28",
-    "status_data": "demo_belum_lengkap"
-  },
-  {
-    "id": "KOS-008",
-    "nama_kos": "Kos Flamboyan Demo",
-    "area": "Darmaga Permai",
-    "alamat_ringkas": "Jl. Flamboyan (data demo)",
-    "deskripsi": "Kos putra bersih dengan wifi cepat.",
-    "harga_bulanan": 1250000,
-    "deposit": 600000,
-    "biaya_listrik": {
-      "termasuk_dalam_sewa": false,
-      "estimasi_bulanan": 120000
-    },
-    "biaya_lain": [],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Single",
-    "ukuran_opsional": 12,
-    "kamar_mandi_dalam": false,
-    "furnished": false,
-    "fasilitas": {
-      "wifi": true,
-      "ac": true,
-      "laundry": false,
-      "parkir": true,
-      "dapur": false,
-      "keamanan": true
-    },
-    "aturan": {
-      "jam_malam": "23.00",
-      "akses_tamu": "Boleh sampai 21.00",
-      "khusus_gender": "Putra",
-      "aturan_hewan": "Tidak boleh"
-    },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 2.1,
-    "catatan_akses": "Ojek 8 menit",
-    "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 8",
-      "telepon": "0800-0000-1008",
-      "catatan": "Kontak placeholder untuk demo"
-    },
-    "last_updated": "2026-11-01",
-    "status_data": "demo_terbaru"
-  },
-  {
-    "id": "KOS-009",
-    "nama_kos": "Kos Gardenia Demo",
-    "area": "Cihideung",
-    "alamat_ringkas": "Jl. Gardenia, Cihideung (data demo)",
-    "deskripsi": "Kos putri dekat pusat makan dan minimarket.",
-    "harga_bulanan": 1500000,
-    "deposit": 800000,
-    "biaya_listrik": {
-      "termasuk_dalam_sewa": false,
-      "estimasi_bulanan": 130000
-    },
-    "biaya_lain": [
-      {
-        "nama": "Laundry bulanan",
-        "jumlah": 100000,
-        "jenis": "bulanan"
-      }
-    ],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Single",
-    "ukuran_opsional": 13,
-    "kamar_mandi_dalam": true,
-    "furnished": false,
-    "fasilitas": {
-      "wifi": true,
-      "ac": false,
-      "laundry": true,
-      "parkir": true,
-      "dapur": false,
-      "keamanan": true
-    },
-    "aturan": {
-      "jam_malam": "22.00",
-      "akses_tamu": "Tidak boleh",
+      "jam_malam": "Maksimal pukul 22.00",
+      "akses_tamu": "Tamu lawan jenis tidak boleh masuk kamar",
       "khusus_gender": "Putri",
       "aturan_hewan": "Tidak boleh"
     },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 2.8,
-    "catatan_akses": "Angkot 15 menit",
-    "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 9",
-      "telepon": "0800-0000-1009",
-      "catatan": "Kontak placeholder untuk demo"
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 0.777,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
+    "foto": [
+      "https://images.rukita.co/buildings/building/Akasia-Feb2020-edited_2.jpg"
+    ],
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/place/akasia-depok",
+    "harga_sumber_teks": "Rp 1.930.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Halaman resmi Rukita mencantumkan Wi-Fi, parkir motor, laundry, CCTV, dapur bersama, kamar furnished, AC, dan kamar mandi dalam. Listrik tidak termasuk untuk tipe kamar yang ditampilkan. Deposit Rp500.000. Harga awal Rp1.930.000/bulan. Fasilitas dan harga dapat berbeda antar tipe kamar."
+  },
+  {
+    "id": "KOS-004",
+    "nama_kos": "Rukita Lavender Depok",
+    "area": "Kukusan",
+    "alamat_ringkas": "Jl. H. Amat II No. 52, Kukusan, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 2070000,
+    "jenis_harga": "mulai_dari",
+    "deposit": null,
+    "biaya_listrik": {
+      "termasuk_dalam_sewa": null,
+      "estimasi_bulanan": null
     },
-    "last_updated": "2026-10-20",
-    "status_data": "demo_terbaru"
+    "biaya_lain": [],
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
+    "ukuran_opsional": null,
+    "kamar_mandi_dalam": true,
+    "furnished": true,
+    "fasilitas": {
+      "wifi": true,
+      "ac": true,
+      "laundry": true,
+      "parkir": true,
+      "dapur": true,
+      "keamanan": true
+    },
+    "aturan": {
+      "jam_malam": "Maksimal pukul 22.00",
+      "akses_tamu": "Tamu lawan jenis tidak boleh masuk kamar",
+      "khusus_gender": "Putra",
+      "aturan_hewan": "Tidak boleh"
+    },
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 0.779,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
+    "foto": [
+      "https://images.rukita.co/buildings/roomvariantphoto/photo/ebf22af3-ca0.jpg"
+    ],
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/place/lavender-depok",
+    "harga_sumber_teks": "Rp 2.070.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Halaman resmi Rukita mencantumkan Wi-Fi, parkir motor, ruang tamu, laundry, CCTV, dan dapur bersama. Tipe kamar yang ditampilkan memiliki AC, kamar mandi dalam, dan furnished. Deposit 50% dari sewa bulanan. Harga awal Rp2.070.000/bulan. Listrik dan air tidak termasuk pada beberapa tipe; cek tipe kamar.",
+    "deposit_keterangan": "50% dari biaya sewa bulanan"
+  },
+  {
+    "id": "KOS-005",
+    "nama_kos": "Rukita Lotus Depok",
+    "area": "Kukusan",
+    "alamat_ringkas": "Jl. Juragan Sinda Raya No. 29, Kukusan, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 1780000,
+    "jenis_harga": "mulai_dari",
+    "deposit": 500000,
+    "biaya_listrik": {
+      "termasuk_dalam_sewa": null,
+      "estimasi_bulanan": null
+    },
+    "biaya_lain": [],
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
+    "ukuran_opsional": null,
+    "kamar_mandi_dalam": true,
+    "furnished": true,
+    "fasilitas": {
+      "wifi": true,
+      "ac": true,
+      "laundry": true,
+      "parkir": true,
+      "dapur": null,
+      "keamanan": true
+    },
+    "aturan": {
+      "jam_malam": null,
+      "akses_tamu": null,
+      "khusus_gender": "Putra",
+      "aturan_hewan": "Tidak boleh"
+    },
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 0.904,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
+    "foto": [
+      "https://images.rukita.co/buildings/building/238dcc69-e59.jpg"
+    ],
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/place/lotus-depok",
+    "harga_sumber_teks": "Rp 1.780.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Halaman resmi Rukita mencantumkan Wi-Fi, parkir motor, ruang tamu, cleaning, laundry, dan CCTV. Tipe kamar yang ditampilkan memiliki AC, kamar mandi dalam, dan furnished. Deposit Rp500.000. Harga mulai Rp1.780.000/bulan; rincian dan ketersediaan bergantung tipe kamar."
+  },
+  {
+    "id": "KOS-006",
+    "nama_kos": "Rukita Tulip Depok",
+    "area": "Kukusan",
+    "alamat_ringkas": "Jl. H. Amat No. 3A, Kukusan, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 1980000,
+    "jenis_harga": "mulai_dari",
+    "deposit": null,
+    "biaya_listrik": {
+      "termasuk_dalam_sewa": null,
+      "estimasi_bulanan": null
+    },
+    "biaya_lain": [],
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
+    "ukuran_opsional": null,
+    "kamar_mandi_dalam": true,
+    "furnished": true,
+    "fasilitas": {
+      "wifi": true,
+      "ac": true,
+      "laundry": true,
+      "parkir": true,
+      "dapur": true,
+      "keamanan": null
+    },
+    "aturan": {
+      "jam_malam": null,
+      "akses_tamu": null,
+      "khusus_gender": "Putri",
+      "aturan_hewan": "Tidak boleh"
+    },
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 0.926,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
+    "foto": [
+      "https://images.rukita.co/buildings/building/92f4bd5e-174d-451c-855b-d077c6aef8fd.jpg"
+    ],
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/place/tulip-depok",
+    "harga_sumber_teks": "Rp 1.980.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Halaman resmi Rukita mencantumkan Wi-Fi, parkir motor, ruang tamu, laundry, kulkas, dan cleaning. Deskripsi hunian menyebut kamar furnished dengan AC dan kamar mandi dalam serta dapur bersama. Harga mulai Rp1.980.000/bulan. Detail listrik dan ketersediaan perlu dikonfirmasi per tipe kamar."
+  },
+  {
+    "id": "KOS-007",
+    "nama_kos": "Pondokan Geha Margonda Depok",
+    "area": "Pondok Cina",
+    "alamat_ringkas": "Jl. Margonda Raya, Gg. Jambu, Pondok Cina, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 1500000,
+    "jenis_harga": "mulai_dari",
+    "deposit": null,
+    "biaya_listrik": {
+      "termasuk_dalam_sewa": null,
+      "estimasi_bulanan": null
+    },
+    "biaya_lain": [],
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
+    "ukuran_opsional": null,
+    "kamar_mandi_dalam": null,
+    "furnished": null,
+    "fasilitas": {
+      "wifi": null,
+      "ac": null,
+      "laundry": null,
+      "parkir": null,
+      "dapur": null,
+      "keamanan": null
+    },
+    "aturan": {
+      "jam_malam": null,
+      "akses_tamu": null,
+      "khusus_gender": null,
+      "aturan_hewan": null
+    },
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 0.892,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
+    "foto": [],
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/kost/dekat/universitas-indonesia-ui",
+    "harga_sumber_teks": "Rp 1.500.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Nama, alamat, harga mulai, dan jarak tercantum pada halaman publik Rukita. Ketersediaan kamar, harga final, fasilitas, aturan, dan kontak harus dikonfirmasi langsung sebelum survei atau transaksi."
+  },
+  {
+    "id": "KOS-008",
+    "nama_kos": "Kost Cozy Corner Margonda Depok",
+    "area": "Pondok Cina",
+    "alamat_ringkas": "Jl. Mawar 4 No. 15A, Pondok Cina, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 2100000,
+    "jenis_harga": "mulai_dari",
+    "deposit": null,
+    "biaya_listrik": {
+      "termasuk_dalam_sewa": null,
+      "estimasi_bulanan": null
+    },
+    "biaya_lain": [],
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
+    "ukuran_opsional": null,
+    "kamar_mandi_dalam": null,
+    "furnished": null,
+    "fasilitas": {
+      "wifi": null,
+      "ac": null,
+      "laundry": null,
+      "parkir": null,
+      "dapur": null,
+      "keamanan": null
+    },
+    "aturan": {
+      "jam_malam": null,
+      "akses_tamu": null,
+      "khusus_gender": null,
+      "aturan_hewan": null
+    },
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 0.983,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
+    "foto": [],
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/kost/dekat/universitas-indonesia-ui",
+    "harga_sumber_teks": "Rp 2.100.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Nama, alamat, harga mulai, dan jarak tercantum pada halaman publik Rukita. Ketersediaan kamar, harga final, fasilitas, aturan, dan kontak harus dikonfirmasi langsung sebelum survei atau transaksi."
+  },
+  {
+    "id": "KOS-009",
+    "nama_kos": "Wisma Abyu Kost Beji Depok",
+    "area": "Kukusan",
+    "alamat_ringkas": "Jl. H.M. Kuru No. 14, Kukusan, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 1300000,
+    "jenis_harga": "mulai_dari",
+    "deposit": null,
+    "biaya_listrik": {
+      "termasuk_dalam_sewa": null,
+      "estimasi_bulanan": null
+    },
+    "biaya_lain": [],
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
+    "ukuran_opsional": null,
+    "kamar_mandi_dalam": null,
+    "furnished": null,
+    "fasilitas": {
+      "wifi": null,
+      "ac": null,
+      "laundry": null,
+      "parkir": null,
+      "dapur": null,
+      "keamanan": null
+    },
+    "aturan": {
+      "jam_malam": null,
+      "akses_tamu": null,
+      "khusus_gender": null,
+      "aturan_hewan": null
+    },
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 1.006,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
+    "foto": [],
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/kost/dekat/universitas-indonesia-ui",
+    "harga_sumber_teks": "Rp 1.300.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Nama, alamat, harga mulai, dan jarak tercantum pada halaman publik Rukita. Ketersediaan kamar, harga final, fasilitas, aturan, dan kontak harus dikonfirmasi langsung sebelum survei atau transaksi."
   },
   {
     "id": "KOS-010",
-    "nama_kos": "Kos Hibiscus Demo",
-    "area": "Cihideung",
-    "alamat_ringkas": "Gang Hibiscus (data demo)",
-    "deskripsi": "Kos campur dengan dapur bersama dan parkir luas.",
-    "harga_bulanan": 900000,
-    "deposit": 400000,
+    "nama_kos": "HD Depok",
+    "area": "Kukusan",
+    "alamat_ringkas": "Jl. H. Amat II No. 73, Kukusan, Beji, Depok, Jawa Barat",
+    "deskripsi": "Listing ditemukan pada halaman publik Rukita untuk area dekat Universitas Indonesia. Harga merupakan harga mulai dari dan dapat berbeda menurut tipe kamar serta periode sewa.",
+    "harga_bulanan": 1700000,
+    "jenis_harga": "mulai_dari",
+    "deposit": null,
     "biaya_listrik": {
-      "termasuk_dalam_sewa": false,
-      "estimasi_bulanan": 90000
+      "termasuk_dalam_sewa": null,
+      "estimasi_bulanan": null
     },
     "biaya_lain": [],
-    "periode_sewa": "bulanan",
-    "tipe_kamar": "Sharing",
+    "periode_sewa": "bulan",
+    "tipe_kamar": null,
     "ukuran_opsional": null,
-    "kamar_mandi_dalam": false,
-    "furnished": false,
+    "kamar_mandi_dalam": null,
+    "furnished": null,
     "fasilitas": {
-      "wifi": true,
-      "ac": false,
-      "laundry": false,
-      "parkir": true,
-      "dapur": true,
-      "keamanan": false
+      "wifi": null,
+      "ac": null,
+      "laundry": null,
+      "parkir": null,
+      "dapur": null,
+      "keamanan": null
     },
     "aturan": {
-      "jam_malam": "Bebas",
-      "akses_tamu": "Boleh",
+      "jam_malam": null,
+      "akses_tamu": null,
       "khusus_gender": null,
-      "aturan_hewan": "Tidak boleh"
+      "aturan_hewan": null
     },
-    "kampus_tujuan": "Kampus IPB Dramaga",
-    "jarak_estimasi_km": 3.0,
-    "catatan_akses": "Angkot 20 menit",
+    "kampus_tujuan": "Universitas Indonesia (UI) Depok",
+    "jarak_estimasi_km": 0.738,
+    "catatan_akses": "Jarak estimasi dari Universitas Indonesia menurut halaman listing Rukita; rute dan titik ukur dapat berbeda.",
     "foto": [],
-    "kontak_demo": {
-      "nama": "Pengelola Demo 10",
-      "telepon": "0800-0000-1010",
-      "catatan": "Kontak placeholder untuk demo"
-    },
-    "last_updated": "2026-07-05",
-    "status_data": "demo_perlu_konfirmasi"
+    "kontak": null,
+    "last_updated": "2026-12-07",
+    "status_data": "sumber_publik_perlu_konfirmasi",
+    "sumber_data": "Rukita",
+    "sumber_url": "https://www.rukita.co/kost/dekat/universitas-indonesia-ui",
+    "harga_sumber_teks": "Rp 1.700.000/bulan (mulai dari)",
+    "catatan_verifikasi": "Nama, alamat, harga mulai, dan jarak tercantum pada halaman publik Rukita. Ketersediaan kamar, harga final, fasilitas, aturan, dan kontak harus dikonfirmasi langsung sebelum survei atau transaksi."
   }
 ]

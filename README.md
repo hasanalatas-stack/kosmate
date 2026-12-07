@@ -1,50 +1,40 @@
-<<<<<<< HEAD
-# KosMate
+# KosMate Revised 2.0
 
-Website pencarian dan perbandingan kos untuk mahasiswa (proyek DDP1). Dibangun dengan Python + Streamlit.
+KosMate adalah aplikasi pencarian kos di sekitar Universitas Indonesia (UI) Depok.
 
-> **Semua data kos adalah DATA DEMO**, bukan listing nyata dan belum diverifikasi. Kontak adalah placeholder.
+## Fitur
+- Beranda dengan akses cepat ke pencarian.
+- Pencarian listing berdasarkan kata kunci, area, rentang harga, dan jarak.
+- Prioritas kecocokan yang hanya dihitung setelah pengguna memilih kriteria.
+- Penjelasan komponen skor dan cakupan data.
+- Kartu listing dengan foto dari sumber publik jika tersedia.
+- Detail kos, perbandingan 2–3 listing, dan estimasi biaya.
+- Nilai yang tidak diketahui ditampilkan sebagai **Belum dikonfirmasi**, bukan dianggap tidak ada atau bernilai nol.
 
-## Masalah & target pengguna
-Informasi kos tersebar dan tidak seragam. Target: mahasiswa baru, perantau, mahasiswa yang ingin pindah kos, dan orang tua/wali.
+## Tampilan (UI/UX)
+- Mode **Terang / Gelap / Otomatis** dan **5 palet warna** (Zamrud, Samudra, Senja, Ametis, Mawar) dipilih dari kartu "Tampilan" di sidebar (segmented control + lingkaran warna); pilihan tersimpan di URL.
+- Ikon SVG kustom (`ui/icons.py`), kartu listing grid/daftar, hero berilustrasi, tabel perbandingan dengan penanda nilai terbaik.
+- Gaya ada di `ui/style.css`, warna tema di `ui/theme.py`, pembangun HTML di `ui/components.py`.
 
-## Status fitur
-- [x] Tahap 1 (Hasan): fondasi, dataset demo (10 listing), data loader, Home, Search placeholder
-- [ ] Tahap 2 (Aflah): search, filter, sorting, kartu, detail
-- [ ] Tahap 3 (Rainsa): KosMatch Score, Compare, Total Cost Preview
-- [ ] Tahap 4 (Nanda): integrasi, UI polish, testing, dokumentasi final
+## Menjalankan aplikasi
 
-## Cara install & menjalankan
 ```bash
-git clone https://github.com/USERNAME/kosmate.git
-cd kosmate
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py
-```
-Jalankan tes: `pip install pytest` lalu `python -m pytest`
-
-## Struktur folder
-```
-kosmate/
-├── app.py              # entry point + navigasi
-├── requirements.txt
-├── data/kos.json       # dataset demo
-├── logic/data_loader.py
-├── pages/home.py, search.py
-├── components/         # kartu, filter (Aflah)
-└── tests/test_logic.py
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
-## Skema data
-Lihat `HANDOFF.md`. Nilai tidak diketahui = `null` (tidak pernah dianggap 0).
+## Menjalankan pengujian logika
 
-## KosMatch Score & kalkulasi biaya
-Akan dijelaskan setelah Tahap 3.
+```bash
+python -m pip install pytest
+python -m pytest -q
+```
 
-## Anggota
-Hasan (fondasi), Aflah (search/filter), Rainsa (fitur pembeda), Nanda (integrasi).
-=======
->>>>>>> 3755da39a0f9d170ee223b4e7b08890c3a12059b
+## Catatan data
+Dataset memuat listing di sekitar UI Depok. Sebagian detail fasilitas, deposit, dan aturan sudah diisi berdasarkan halaman listing properti yang bersangkutan. Data harga dan fasilitas dapat berubah serta beberapa fasilitas berlaku hanya untuk tipe kamar tertentu. Periksa tautan sumber dan konfirmasi langsung kepada pengelola sebelum survei atau transaksi.
+
+Menambah foto sendiri: taruh file di `assets/foto/` dengan nama `<ID listing>.jpg` (mis. `KOS-007.jpg`; tambahan `KOS-007_2.jpg`), atau tulis nama filenya di kolom `foto` pada `data/kos.json`. Foto langsung muncul di kartu, detail, dan perbandingan.
+
+Foto properti dari sumber publik berasal dari URL gambar yang disediakan pada halaman listing publik Rukita. Jika foto tidak tersedia untuk listing tertentu, aplikasi menampilkan placeholder, bukan foto properti lain.
+
+Lihat `AUDIT.md` untuk ringkasan perubahan dan batasan data.

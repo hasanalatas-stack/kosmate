@@ -1,4 +1,4 @@
-"""Logika Preference Form dan KosMatch Score untuk KosMate.
+"""Logika skor kecocokan listing untuk alur pencarian KosMate.
 
 Skema data utama mengikuti Panduan Proyek KosMate:
 harga_bulanan, deposit, biaya_listrik, biaya_lain, tipe_kamar,
@@ -65,21 +65,44 @@ def _score_lokasi(kos, preferensi):
     distance = _to_number(kos.get("jarak_estimasi_km"))
     preferred_area = preferensi.get("area_tujuan")
     kos_area = kos.get("area")
-    if max_distance is None or distance is None:
-        if preferred_area and kos_area:
-            if str(preferred_area).strip().lower() == str(kos_area).strip().lower():
-                return 100.0, "Area kos sesuai dengan area tujuan."
+
+    distance_score = None
+    area_score = None
+    reasons = []
+
+    if max_distance is not None and distance is not None:
+        if distance <= max_distance:
+            distance_score = 100.0
+            reasons.append(f"Jarak {distance:g} km sesuai batas preferensi.")
+        elif max_distance == 0:
+            distance_score = 0.0
+            reasons.append("Jarak kos melebihi batas preferensi.")
+        else:
+            distance_score = max(
+                0.0,
+                100.0 - ((distance - max_distance) / max_distance * 100.0)
+            )
+            reasons.append(f"Jarak {distance:g} km melebihi batas {max_distance:g} km.")
+
+    if preferred_area and kos_area:
+        area_score = 100.0 if str(preferred_area).strip().lower() == str(kos_area).strip().lower() else 0.0
+        reasons.append(
+            "Area kos sesuai dengan area tujuan." if area_score == 100.0
+            else f"Lokasi kos berada di {kos_area}, bukan area prioritas {preferred_area}."
+        )
+
+    available = []
+    if distance_score is not None:
+        available.append((distance_score, 0.6 if area_score is not None else 1.0))
+    if area_score is not None:
+        available.append((area_score, 0.4 if distance_score is not None else 1.0))
+
+    if not available:
         return None, "Jarak atau area belum cukup tersedia untuk dinilai."
-    if distance <= max_distance:
-        return 100.0, f"Jarak {distance:g} km sesuai batas preferensi."
-    if max_distance == 0:
-        return 0.0, "Jarak kos melebihi batas preferensi."
-    
-    score = max(
-        0.0, 
-        100.0 - ((distance - max_distance) / max_distance * 100.0)
-    )
-    return score, f"Jarak {distance:g} km melebihi batas {max_distance:g} km."
+
+    total_weight = sum(weight for _, weight in available)
+    score = sum(value * weight for value, weight in available) / total_weight
+    return score, " ".join(reasons)
 
 
 def _score_facilities(kos, preferensi):
@@ -105,7 +128,7 @@ def _score_facilities(kos, preferensi):
     if not known:
         return None, "Informasi fasilitas yang diprioritaskan belum tersedia."
     
-    score = available / len(known) * 100.0
+    score = available / len(wanted) * 100.0
     reason = (
         f"Fasilitas tersedia: {available} dari "
         f"{len(known)} data fasilitas yang diketahui."
