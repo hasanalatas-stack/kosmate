@@ -173,10 +173,10 @@ Proyek ini dikerjakan oleh kelompok yang terdiri dari empat anggota:
 
 | Anggota | Kontribusi |
 |---|---|
-| Hasan Alatas | [	Project Foundation & Data Management - membangun repository GitHub, menyusun struktur folder dan fondasi aplikasi Streamlit, merancang struktur dataset kos, serta mengembangkan fungsi pembacaan dan pengelolaan data. ] |
-| Aflah | [	Search & Filtering - mengembangkan fitur pencarian kos berdasarkan kata kunci, area, rentang harga, jarak, serta fitur penyaringan dan pengurutan listing.] |
-| Rainsa | [Matching & Comparison - mengembangkan logika KosMatch Score, sistem pencocokan preferensi pengguna, fitur perbandingan listing, serta kalkulasi estimasi biaya.] |
-| Nanda | [Integration & UI/UX - mengintegrasikan modul-modul yang dikembangkan anggota kelompok, menyempurnakan antarmuka dan pengalaman pengguna, serta memastikan konsistensi tampilan dan alur aplikasi.] |
+| Hasan Alatas | 	Project Foundation & Data Management - membangun repository GitHub, menyusun struktur folder dan fondasi aplikasi Streamlit, merancang struktur dataset kos, serta mengembangkan fungsi pembacaan dan pengelolaan data.  |
+| Aflah | 	Search & Filtering - mengembangkan fitur pencarian kos berdasarkan kata kunci, area, rentang harga, jarak, serta fitur penyaringan dan pengurutan listing. |
+| Rainsa |  Matching & Comparison - mengembangkan logika KosMatch Score, sistem pencocokan preferensi pengguna, fitur perbandingan listing, serta kalkulasi estimasi biaya.  |
+| Nanda |  Integration & UI/UX - mengintegrasikan modul-modul yang dikembangkan anggota kelompok, menyempurnakan antarmuka dan pengalaman pengguna, serta memastikan konsistensi tampilan dan alur aplikasi.  |
 
 Setiap anggota diharapkan berkontribusi dalam pengembangan proyek. Riwayat pengerjaan dan kontribusi dapat dilihat melalui commit history repository GitHub.
 
