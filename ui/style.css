@@ -509,3 +509,26 @@ table.ct td.bestcell { background:var(--soft); font-weight:800; }
 /* toolbar urutan / tampilan */
 .st-key-toolbar { background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:14px 16px 12px; box-shadow:var(--shadow); }
 .st-key-toolbar [data-testid="stWidgetLabel"] p { font-size:.78rem; font-weight:700; color:var(--muted) !important; }
+/* Responsive Layout */
+@media screen and (max-width: 768px) {
+    .block-container {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+        padding-top: 1rem !important;
+    }
+
+    .stApp h1 {
+        font-size: 1.8rem !important;
+    }
+
+    .stApp h2 {
+        font-size: 1.4rem !important;
+    }
+}
+
+/* Keyboard Navigation */
+.stApp button:focus-visible,
+.stApp a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
