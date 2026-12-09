@@ -52,6 +52,9 @@ Implementasi tampilan utama berada di folder `ui/`:
 
 ## 5. Struktur Proyek
 
+
+## 5. Struktur Proyek
+
 ```text
 kosmate/
 ├── .streamlit/
@@ -63,13 +66,17 @@ kosmate/
 ├── data/
 │   └── kos.json
 ├── logic/
+│   ├── __init__.py
 │   ├── comparison.py
+│   ├── cost_calculator.py
 │   ├── data_loader.py
 │   ├── matching.py
 │   └── search_utils.py
 ├── pages/
 │   ├── home.py
 │   ├── search.py
+│   ├── detail.py
+│   ├── recommendations.py
 │   └── compare.py
 ├── tests/
 │   └── test_logic.py
@@ -78,12 +85,14 @@ kosmate/
 │   ├── icons.py
 │   ├── style.css
 │   └── theme.py
+├── .gitignore
 ├── app.py
 ├── requirements.txt
 ├── README.md
 ├── HANDOFF.md
 └── AUDIT.md
 ```
+
 
 ## 6. Instalasi dan Cara Menjalankan
 
@@ -104,13 +113,13 @@ cd kosmate
 **Langkah 3 — Install dependencies**
 
 ```bash
-python -m pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 ```
 
 **Langkah 4 — Jalankan aplikasi**
 
 ```bash
-python -m streamlit run app.py
+python3 -m streamlit run app.py
 ```
 
 Aplikasi akan berjalan melalui browser menggunakan alamat lokal yang ditampilkan di terminal.
@@ -122,13 +131,13 @@ KosMate menggunakan Pytest untuk menguji fungsi-fungsi logika program.
 Install Pytest:
 
 ```bash
-python -m pip install pytest
+python3 -m pip install pytest
 ```
 
 Jalankan pengujian:
 
 ```bash
-python -m pytest -q
+python3 -m pytest -q
 ```
 
 **Hasil pengujian terakhir: 17 passed.**
